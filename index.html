@@ -3,8 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="referrer" content="no-referrer">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=3.0">
-<title>📖 W1 : นส. 100-9 บทที่ 6 (IPB) — Mind Map เจาะลึก 27 จุด | Staff OS</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=3.0, viewport-fit=cover">
+<meta name="theme-color" content="#132a22">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23132a22'/%3E%3Crect x='3' y='3' width='58' height='58' rx='11' fill='none' stroke='%23fbbf24' stroke-width='3'/%3E%3Ctext x='32' y='43' font-size='32' text-anchor='middle'%3E%F0%9F%A7%AD%3C/text%3E%3C/svg%3E">
+<title>🧭 บทที่ 6 : การเตรียมสนามรบด้านการข่าว (IPB) — Mind Map เจาะลึก 27 จุด • DEFF THANAWAT</title>
 <style>
   :root {
     --bg: #f1f5f3;
@@ -16,6 +18,7 @@
     --army-mid: #1d4434;
     --army-light: #e8f3ee;
     --gold: #f59e0b;
+    --gold-bright: #fcd34d;
     --gold-soft: #fef3c7;
 
     --s1: #2563eb; --s1-bg: #eff6ff; --s1-bd: #bfdbfe;
@@ -29,6 +32,7 @@
   }
 
   * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
   body {
     margin: 0;
     font-family: "Sarabun", "Prompt", "Noto Sans Thai", "Segoe UI", Tahoma, sans-serif;
@@ -37,6 +41,9 @@
     line-height: 1.6;
     font-size: 16px;
     overflow-x: hidden;
+  }
+  body.map-fs-lock {
+    overflow: hidden;
   }
 
   /* ================= COMPACT TOP BAR ================= */
@@ -56,96 +63,113 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 10px;
-    flex-wrap: wrap;
+    gap: 12px;
   }
   .brand-left {
     display: flex;
-    align-items: center;
-    gap: 10px;
-    flex-wrap: wrap;
-  }
-  .nav-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    padding: 5px 11px;
-    border-radius: 8px;
-    background: rgba(255,255,255,0.12);
-    border: 1px solid rgba(255,255,255,0.22);
-    color: #fff;
-    text-decoration: none;
-    font-size: 0.84rem;
-    font-weight: 600;
-    transition: all 0.15s;
-    white-space: nowrap;
-  }
-  .nav-pill:hover { background: rgba(255,255,255,0.24); }
-  .nav-pill.w2-link {
-    background: rgba(245, 158, 11, 0.2);
-    border-color: rgba(251, 191, 36, 0.55);
-    color: #fde68a;
-  }
-  .page-badge {
-    background: var(--gold);
-    color: var(--army-dark);
-    font-weight: 800;
-    font-size: 0.76rem;
-    padding: 2px 9px;
-    border-radius: 999px;
+    flex-direction: column;
+    gap: 1px;
+    min-width: 0;
   }
   .topbar-title {
     margin: 0;
-    font-size: 1.02rem;
-    font-weight: 700;
+    font-size: 1.08rem;
+    font-weight: 800;
     letter-spacing: 0.2px;
+    line-height: 1.3;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+  .topbar-sub {
+    margin: 0;
+    font-size: 0.78rem;
+    color: #a7f3d0;
+    font-weight: 500;
+    line-height: 1.25;
   }
   .topbar-right {
     display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 5px;
+    flex-shrink: 0;
+  }
+  .creator-credit {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.9px;
+    color: var(--gold-bright);
+    background: rgba(251, 191, 36, 0.14);
+    border: 1px solid rgba(251, 191, 36, 0.42);
+    padding: 2px 9px;
+    border-radius: 999px;
+    line-height: 1.3;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .topbar-actions {
+    display: flex;
     align-items: center;
     gap: 8px;
-    flex-wrap: wrap;
   }
   .progress-chip {
-    background: rgba(0,0,0,0.26);
+    background: rgba(0,0,0,0.28);
     border: 1px solid rgba(255,255,255,0.2);
     padding: 4px 11px;
     border-radius: 999px;
-    font-size: 0.82rem;
+    font-size: 0.8rem;
     color: #d1fae5;
     font-weight: 600;
+    white-space: nowrap;
   }
   .btn-index {
     background: #fff;
     color: var(--army-dark);
     border: none;
-    padding: 6px 13px;
+    padding: 5px 12px;
     border-radius: 8px;
     font-family: inherit;
-    font-size: 0.85rem;
+    font-size: 0.82rem;
     font-weight: 700;
     cursor: pointer;
     display: inline-flex;
     align-items: center;
     gap: 5px;
     box-shadow: 0 2px 6px rgba(0,0,0,0.16);
-    transition: transform 0.15s;
+    transition: transform 0.15s, background 0.15s;
+    white-space: nowrap;
   }
-  .btn-index:hover { transform: translateY(-1px); }
+  .btn-index:hover { transform: translateY(-1px); background: #f8faf9; }
 
   /* ================= MAIN WORKSPACE (LEFT MAP / RIGHT DETAIL) ================= */
   .workspace {
     max-width: 1520px;
-    margin: 14px auto 36px;
+    margin: 14px auto 24px;
     padding: 0 14px;
     display: grid;
     grid-template-columns: 1.62fr 1fr;
     gap: 16px;
     align-items: start;
   }
-  @media (max-width: 1080px) {
+  /* Tablet / iPad & Landscape Mobile: Keep side-by-side PC-like layout! */
+  @media (max-width: 1079px) and (min-width: 768px) {
+    .workspace {
+      grid-template-columns: 1.25fr 1fr;
+      gap: 12px;
+      padding: 0 10px;
+    }
+  }
+  @media (max-width: 767px) {
     .workspace {
       grid-template-columns: 1fr;
+      margin: 10px auto 20px;
+      padding: 0 8px;
+      gap: 12px;
     }
   }
 
@@ -160,23 +184,43 @@
     display: flex;
     flex-direction: column;
   }
+  .map-panel.is-fullscreen {
+    position: fixed;
+    inset: 0;
+    z-index: 1500;
+    border-radius: 0;
+    border: none;
+    width: 100vw;
+    height: 100dvh;
+    height: 100vh;
+  }
+  .map-panel.is-fullscreen .map-canvas-shell {
+    flex: 1 1 auto;
+    min-height: 0;
+  }
+  .map-panel.is-fullscreen .map-viewport {
+    height: 100% !important;
+    max-height: none !important;
+    min-height: 0 !important;
+  }
 
   .map-toolbar {
-    padding: 10px 14px;
+    padding: 9px 12px;
     background: #f8faf9;
     border-bottom: 1px solid var(--border);
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 10px;
+    gap: 8px;
     flex-wrap: wrap;
+    flex-shrink: 0;
   }
   .map-legend {
     display: flex;
     align-items: center;
     gap: 10px;
     flex-wrap: wrap;
-    font-size: 0.8rem;
+    font-size: 0.78rem;
     color: var(--muted);
   }
   .legend-item {
@@ -184,22 +228,23 @@
     align-items: center;
     gap: 5px;
     font-weight: 600;
+    white-space: nowrap;
   }
-  .dot-root { width: 12px; height: 12px; border-radius: 4px; background: var(--army-dark); display: inline-block; }
-  .dot-step { width: 12px; height: 12px; border-radius: 4px; background: #fff; border: 2px solid #64748b; display: inline-block; }
-  .dot-active { width: 12px; height: 12px; border-radius: 4px; background: #fef3c7; border: 2px solid var(--gold); display: inline-block; }
+  .dot-root { width: 11px; height: 11px; border-radius: 3px; background: var(--army-dark); border: 1.5px solid var(--gold); display: inline-block; }
+  .dot-step { width: 11px; height: 11px; border-radius: 3px; background: #fff; border: 2px solid #64748b; display: inline-block; }
+  .dot-active { width: 11px; height: 11px; border-radius: 3px; background: #fef3c7; border: 2px solid var(--gold); display: inline-block; }
 
-  /* Compact 1-2-3 How-To Guide on Top-Right of White Area */
+  /* Compact 1-2-3 How-To Guide */
   .howto-card {
     background: #fffbeb;
     border: 1.5px solid #fcd34d;
     border-radius: 10px;
-    padding: 6px 11px;
-    font-size: 0.8rem;
+    padding: 5px 10px;
+    font-size: 0.78rem;
     color: #78350f;
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 8px;
     flex-wrap: wrap;
     box-shadow: 0 2px 6px rgba(217, 119, 6, 0.08);
   }
@@ -209,11 +254,12 @@
     display: inline-flex;
     align-items: center;
     gap: 4px;
+    white-space: nowrap;
   }
   .howto-steps {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 6px;
     flex-wrap: wrap;
   }
   .howto-step {
@@ -228,10 +274,21 @@
     background: transparent;
     border: none;
     color: #92400e;
+    font-family: inherit;
     font-weight: 800;
     cursor: pointer;
     font-size: 0.78rem;
-    padding: 2px 4px;
+    padding: 2px 5px;
+    border-radius: 5px;
+  }
+  .howto-toggle:hover { background: rgba(245, 158, 11, 0.15); }
+
+  /* Shell keeping floating zoom controls pinned to bottom-left of visible board */
+  .map-canvas-shell {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background-color: #0f231c;
   }
 
   /* Viewport for Pan/Zoom Mind Map — Tactical Dark Green Board */
@@ -244,20 +301,45 @@
     background-size: 22px 22px;
     box-shadow: inset 0 4px 22px rgba(0, 0, 0, 0.35);
     overflow: auto;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-x pan-y;
+    overscroll-behavior: contain;
     cursor: grab;
     user-select: none;
+    -webkit-user-select: none;
   }
   .map-viewport:active { cursor: grabbing; }
-  @media (max-width: 768px) {
-    .map-viewport { height: 500px; }
+
+  @media (max-width: 1079px) and (min-width: 768px) {
+    .map-viewport {
+      height: calc(100vh - 155px);
+      min-height: 480px;
+      max-height: 680px;
+    }
+  }
+  @media (max-width: 767px) {
+    .map-viewport {
+      height: 44vh;
+      min-height: 310px;
+      max-height: 410px;
+    }
   }
 
-  .map-stage {
+  /* Sizer ensures scrollbars always match zoomed dimensions cleanly */
+  .map-sizer {
     position: relative;
-    transform-origin: 0 0;
-    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
     min-width: 100%;
     min-height: 100%;
+  }
+  .map-stage {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform-origin: 0 0;
+    will-change: transform;
+  }
+  .map-stage.zoom-animate {
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
   }
   .map-svg {
     position: absolute;
@@ -267,40 +349,73 @@
     overflow: visible;
   }
 
-  /* Floating Zoom Controls (Bottom-Left of Map) */
+  /* Subtle Gesture Hint Badge (Top-Right of Green Board) */
+  .gesture-hint {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    z-index: 25;
+    background: rgba(15, 35, 28, 0.78);
+    color: #a7f3d0;
+    border: 1px solid rgba(110, 231, 183, 0.28);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    pointer-events: none;
+    letter-spacing: 0.1px;
+  }
+
+  /* Floating Zoom Controls (Always pinned Bottom-Left of Visible Board) */
   .zoom-controls {
     position: absolute;
-    bottom: 14px;
-    left: 14px;
+    bottom: 12px;
+    left: 12px;
     z-index: 30;
     display: flex;
-    gap: 6px;
+    align-items: center;
+    gap: 5px;
     background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
     padding: 5px;
     border-radius: 10px;
     border: 1px solid var(--border);
-    box-shadow: var(--shadow-md);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28);
   }
   .zoom-btn {
     border: 1px solid #e2e8f0;
     background: #fff;
     color: var(--text);
-    padding: 5px 10px;
+    padding: 5px 9px;
     border-radius: 7px;
     font-family: inherit;
-    font-size: 0.82rem;
+    font-size: 0.8rem;
     font-weight: 700;
     cursor: pointer;
     transition: all 0.15s;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    white-space: nowrap;
   }
   .zoom-btn:hover { background: var(--army-light); border-color: var(--army-mid); }
+  .zoom-btn.fs-active {
+    background: var(--army-dark);
+    color: var(--gold-bright);
+    border-color: var(--army-dark);
+  }
   .zoom-level-tag {
     display: inline-flex;
     align-items: center;
-    padding: 0 6px;
-    font-size: 0.8rem;
-    font-weight: 700;
-    color: var(--muted);
+    justify-content: center;
+    min-width: 42px;
+    padding: 0 4px;
+    font-size: 0.78rem;
+    font-weight: 800;
+    color: var(--army-dark);
   }
 
   /* ================= MIND MAP NODE CARDS (HIGH-CONTRAST ON #0f231c) ================= */
@@ -316,6 +431,7 @@
     flex-direction: column;
     justify-content: center;
     will-change: left, top, opacity, transform;
+    -webkit-tap-highlight-color: transparent;
   }
   .mm-node:hover {
     box-shadow: 0 12px 26px rgba(0, 0, 0, 0.42);
@@ -440,16 +556,27 @@
     box-shadow: var(--shadow-md);
     padding: 18px;
     position: sticky;
-    top: 64px;
+    top: 78px;
   }
-  @media (max-width: 1080px) {
-    .detail-panel { position: static; }
+  @media (max-width: 1079px) and (min-width: 768px) {
+    .detail-panel {
+      padding: 14px;
+      top: 72px;
+      max-height: calc(100vh - 88px);
+      overflow-y: auto;
+    }
+  }
+  @media (max-width: 767px) {
+    .detail-panel {
+      position: static;
+      padding: 14px 13px;
+    }
   }
 
   .detail-header {
     border-bottom: 1px solid var(--border);
-    padding-bottom: 12px;
-    margin-bottom: 14px;
+    padding-bottom: 11px;
+    margin-bottom: 12px;
   }
   .detail-meta-row {
     display: flex;
@@ -463,19 +590,19 @@
     background: var(--army-dark);
     color: #fcd34d;
     font-weight: 800;
-    font-size: 0.85rem;
-    padding: 3px 11px;
+    font-size: 0.84rem;
+    padding: 3px 10px;
     border-radius: 8px;
     letter-spacing: 0.3px;
   }
   .detail-breadcrumb {
-    font-size: 0.78rem;
+    font-size: 0.77rem;
     color: var(--muted);
     font-weight: 600;
   }
   .detail-title {
     margin: 4px 0 0;
-    font-size: 1.22rem;
+    font-size: 1.18rem;
     font-weight: 800;
     color: var(--army-dark);
     line-height: 1.38;
@@ -486,23 +613,24 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 8px;
-    margin-bottom: 14px;
+    margin-bottom: 13px;
   }
   .step-nav-btn {
-    padding: 9px 12px;
+    padding: 9px 10px;
     border-radius: 10px;
     border: 1.5px solid var(--border);
     background: #f8faf9;
     color: var(--text);
     font-family: inherit;
-    font-size: 0.88rem;
+    font-size: 0.86rem;
     font-weight: 700;
     cursor: pointer;
     transition: all 0.15s;
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 6px;
+    gap: 5px;
+    -webkit-tap-highlight-color: transparent;
   }
   .step-nav-btn:hover:not(:disabled) {
     background: var(--army-light);
@@ -528,11 +656,11 @@
     border-left: 4px solid #0284c7;
     border-radius: 10px;
     padding: 12px 14px;
-    margin-bottom: 12px;
+    margin-bottom: 11px;
   }
   .info-box h4 {
     margin: 0 0 7px;
-    font-size: 0.94rem;
+    font-size: 0.93rem;
     color: #0369a1;
     display: flex;
     align-items: center;
@@ -541,7 +669,7 @@
   .info-box ul {
     margin: 0;
     padding-left: 19px;
-    font-size: 0.93rem;
+    font-size: 0.92rem;
   }
   .info-box li { margin-bottom: 6px; }
   .info-box li:last-child { margin-bottom: 0; }
@@ -552,12 +680,12 @@
     border-left: 4px solid #16a34a;
     border-radius: 10px;
     padding: 11px 14px;
-    margin-bottom: 12px;
-    font-size: 0.91rem;
+    margin-bottom: 11px;
+    font-size: 0.9rem;
   }
   .example-box h4 {
     margin: 0 0 4px;
-    font-size: 0.91rem;
+    font-size: 0.9rem;
     color: #15803d;
   }
 
@@ -567,12 +695,12 @@
     border-left: 4px solid #d97706;
     border-radius: 10px;
     padding: 11px 14px;
-    margin-bottom: 14px;
-    font-size: 0.91rem;
+    margin-bottom: 13px;
+    font-size: 0.9rem;
   }
   .exam-box h4 {
     margin: 0 0 4px;
-    font-size: 0.92rem;
+    font-size: 0.91rem;
     color: #b45309;
   }
 
@@ -601,8 +729,8 @@
     flex-wrap: wrap;
   }
   .tts-select-voice {
-    flex: 1 1 190px;
-    min-width: 170px;
+    flex: 1 1 180px;
+    min-width: 150px;
     max-width: 100%;
     text-overflow: ellipsis;
   }
@@ -610,13 +738,13 @@
     flex: 0 0 auto;
   }
   .tts-btn {
-    padding: 6px 11px;
+    padding: 6px 10px;
     border-radius: 8px;
     border: 1px solid #cbd5e1;
     background: #fff;
     color: var(--text);
     font-family: inherit;
-    font-size: 0.82rem;
+    font-size: 0.81rem;
     font-weight: 700;
     cursor: pointer;
     display: inline-flex;
@@ -636,20 +764,20 @@
     border-color: #dc2626;
   }
   .tts-select {
-    padding: 5px 9px;
+    padding: 5px 8px;
     border-radius: 8px;
     border: 1px solid #cbd5e1;
     background: #fff;
     color: var(--text);
     font-family: inherit;
-    font-size: 0.8rem;
+    font-size: 0.79rem;
     font-weight: 700;
     cursor: pointer;
   }
   .tts-select:focus { outline: 2px solid var(--army-mid); }
   .voice-status {
     margin-top: 7px;
-    font-size: 0.78rem;
+    font-size: 0.77rem;
     padding: 6px 9px;
     border-radius: 7px;
     line-height: 1.45;
@@ -676,6 +804,129 @@
   }
   .script-preview.show { display: block; }
 
+  /* ================= FOOTER (CREATOR CREDIT) ================= */
+  .site-footer {
+    max-width: 1520px;
+    margin: 0 auto 24px;
+    padding: 14px 16px;
+    text-align: center;
+    font-size: 0.82rem;
+    color: var(--muted);
+    border-top: 2px solid #d5e0da;
+  }
+  .site-footer strong {
+    color: var(--army-dark);
+  }
+  .footer-credit {
+    display: inline-block;
+    margin-left: 4px;
+    padding: 1px 8px;
+    border-radius: 999px;
+    background: var(--army-dark);
+    color: var(--gold-bright);
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    font-size: 0.76rem;
+  }
+
+  /* ================= MOBILE PORTRAIT POLISH (MATCH DESKTOP CLEANLINESS) ================= */
+  @media (max-width: 767px) {
+    .topbar-inner {
+      padding: 8px 10px;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 6px;
+    }
+    .topbar-head-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .topbar-title {
+      font-size: 0.93rem;
+      line-height: 1.28;
+    }
+    .topbar-sub {
+      font-size: 0.72rem;
+    }
+    .topbar-right {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      gap: 6px;
+    }
+    .creator-credit {
+      font-size: 0.68rem;
+      padding: 2px 7px;
+      letter-spacing: 0.6px;
+    }
+    .topbar-actions {
+      gap: 6px;
+    }
+    .progress-chip {
+      font-size: 0.74rem;
+      padding: 3px 8px;
+    }
+    .btn-index {
+      font-size: 0.76rem;
+      padding: 4px 9px;
+    }
+
+    .map-toolbar {
+      padding: 7px 10px;
+      gap: 6px;
+    }
+    .map-legend {
+      gap: 8px;
+      font-size: 0.73rem;
+    }
+    .howto-card {
+      padding: 4px 8px;
+      font-size: 0.73rem;
+      gap: 6px;
+      width: 100%;
+      justify-content: space-between;
+    }
+    .howto-steps {
+      width: 100%;
+    }
+    .gesture-hint {
+      font-size: 0.68rem;
+      padding: 2px 8px;
+      top: 8px;
+      right: 8px;
+    }
+    .zoom-controls {
+      bottom: 8px;
+      left: 8px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .zoom-btn {
+      padding: 5px 8px;
+      font-size: 0.76rem;
+    }
+    .zoom-btn .z-label {
+      display: none;
+    }
+    .zoom-level-tag {
+      min-width: 36px;
+      font-size: 0.74rem;
+    }
+    .detail-title {
+      font-size: 1.06rem;
+    }
+    .step-nav-btn {
+      font-size: 0.82rem;
+      padding: 8px 8px;
+    }
+    .info-box ul, .example-box, .exam-box {
+      font-size: 0.88rem;
+    }
+  }
+
   /* ================= MODAL: 27-NODE QUICK INDEX ================= */
   .modal-backdrop {
     position: fixed;
@@ -685,7 +936,7 @@
     display: none;
     align-items: center;
     justify-content: center;
-    padding: 16px;
+    padding: 14px;
   }
   .modal-backdrop.open { display: flex; }
   .modal-card {
@@ -700,14 +951,15 @@
     overflow: hidden;
   }
   .modal-head {
-    padding: 14px 18px;
+    padding: 13px 16px;
     background: var(--army-dark);
     color: #fff;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 10px;
   }
-  .modal-head h3 { margin: 0; font-size: 1.05rem; }
+  .modal-head h3 { margin: 0; font-size: 1rem; }
   .modal-close {
     background: rgba(255,255,255,0.16);
     border: none;
@@ -717,12 +969,13 @@
     height: 32px;
     border-radius: 8px;
     cursor: pointer;
+    flex-shrink: 0;
   }
   .modal-body {
-    padding: 14px 18px;
+    padding: 12px 14px;
     overflow-y: auto;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
     gap: 8px;
   }
   .idx-item {
@@ -733,7 +986,7 @@
     display: flex;
     align-items: center;
     gap: 8px;
-    font-size: 0.86rem;
+    font-size: 0.85rem;
     transition: all 0.14s;
   }
   .idx-item:hover { background: var(--army-light); border-color: var(--army-mid); }
@@ -742,7 +995,7 @@
     background: var(--army-dark);
     color: #fcd34d;
     font-weight: 800;
-    font-size: 0.75rem;
+    font-size: 0.74rem;
     padding: 2px 7px;
     border-radius: 6px;
     flex-shrink: 0;
@@ -755,14 +1008,15 @@
 <header class="topbar">
   <div class="topbar-inner">
     <div class="brand-left">
-      <a href="index.html" class="nav-pill">🏠 หน้าหลัก W1</a>
-      <a href="ns100-9.html" class="nav-pill">📗 นส. 100-9 รวม</a>
-      <span class="page-badge">W1 MASTER TEMPLATE</span>
-      <h1 class="topbar-title">บทที่ 6 : การเตรียมสนามรบด้านการข่าว (IPB)</h1>
+      <h1 class="topbar-title">🧭 บทที่ 6 : การเตรียมสนามรบด้านการข่าว (IPB)</h1>
+      <p class="topbar-sub">นส. 100-9 • Mind Map เจาะลึก 4 ขั้นตอน 27 จุด</p>
     </div>
     <div class="topbar-right">
-      <span class="progress-chip" id="progressChip">✅ ศึกษาแล้ว 1 / 27 จุด</span>
-      <button class="btn-index" onclick="openIndexModal()">🗺️ สารบัญ 27 จุด</button>
+      <div class="creator-credit">DEFF THANAWAT</div>
+      <div class="topbar-actions">
+        <span class="progress-chip" id="progressChip">✅ ศึกษาแล้ว 1 / 27 จุด</span>
+        <button type="button" class="btn-index" onclick="openIndexModal()">🗺️ สารบัญ 27 จุด</button>
+      </div>
     </div>
   </div>
 </header>
@@ -771,38 +1025,45 @@
 <main class="workspace">
 
   <!-- LEFT: HORIZONTAL TREE MIND MAP -->
-  <section class="map-panel" aria-label="แผนผังความคิดเจาะลึก บทที่ 6 IPB">
+  <section class="map-panel" id="mapPanel" aria-label="แผนผังความคิดเจาะลึก บทที่ 6 IPB">
     <div class="map-toolbar">
       <div class="map-legend">
-        <span class="legend-item"><span class="dot-root"></span> หัวข้อหลัก (บทที่ 6)</span>
-        <span class="legend-item"><span class="dot-step"></span> ขั้นตอนหลัก 1–4</span>
-        <span class="legend-item"><span class="dot-active"></span> จุดที่กำลังศึกษา</span>
+        <span class="legend-item"><span class="dot-root"></span> หัวข้อหลัก (IPB)</span>
+        <span class="legend-item"><span class="dot-step"></span> ขั้นตอน 1–4</span>
+        <span class="legend-item"><span class="dot-active"></span> จุดที่เลือก</span>
       </div>
 
-      <!-- COMPACT 1-2-3 HOW-TO IN TOP-RIGHT OF WHITE AREA -->
+      <!-- COMPACT 1-2-3 HOW-TO -->
       <div class="howto-card" id="howtoCard">
-        <span class="howto-title">💡 วิธีใช้งาน:</span>
+        <span class="howto-title">💡 วิธีใช้:</span>
         <div class="howto-steps" id="howtoSteps">
-          <span class="howto-step">1️⃣ คลิกกิ่งเพื่อแตกกิ่งขวา</span>
-          <span class="howto-step">2️⃣ อ่านสรุป &amp; เก็งสอบฝั่งขวา</span>
+          <span class="howto-step">1️⃣ แตะกิ่งเพื่อขยายขวา</span>
+          <span class="howto-step">2️⃣ คีบนิ้ว / เมาส์แพด ซูมเข้า-ออก</span>
           <span class="howto-step">3️⃣ กดถัดไป (#01→#27)</span>
         </div>
-        <button class="howto-toggle" onclick="toggleHowto()" id="howtoToggleBtn" title="ย่อ/ขยายคำแนะนำ">ซ่อน</button>
+        <button type="button" class="howto-toggle" onclick="toggleHowto()" id="howtoToggleBtn" title="ย่อ/ขยายคำแนะนำ">ซ่อน</button>
       </div>
     </div>
 
-    <div class="map-viewport" id="mapViewport">
-      <div class="map-stage" id="mapStage">
-        <svg class="map-svg" id="mapSvg"></svg>
-        <div id="mapNodesLayer"></div>
+    <div class="map-canvas-shell">
+      <div class="gesture-hint" id="gestureHint">🤏 คีบนิ้ว / เมาส์แพด เพื่อซูม</div>
+
+      <div class="map-viewport" id="mapViewport">
+        <div class="map-sizer" id="mapSizer">
+          <div class="map-stage" id="mapStage">
+            <svg class="map-svg" id="mapSvg"></svg>
+            <div id="mapNodesLayer"></div>
+          </div>
+        </div>
       </div>
 
-      <!-- ZOOM & RESET CONTROLS -->
+      <!-- FLOATING ZOOM, CENTER & FULLSCREEN CONTROLS -->
       <div class="zoom-controls">
-        <button class="zoom-btn" onclick="changeZoom(-0.12)" title="ซูมออก">➖ ซูมออก</button>
+        <button type="button" class="zoom-btn" onclick="changeZoom(-0.12)" title="ซูมออก">➖<span class="z-label"> ซูมออก</span></button>
         <span class="zoom-level-tag" id="zoomTag">100%</span>
-        <button class="zoom-btn" onclick="changeZoom(0.12)" title="ซูมเข้า">➕ ซูมเข้า</button>
-        <button class="zoom-btn" onclick="resetView()" title="รีเซ็ตมุมมอง">🎯 จัดกลาง</button>
+        <button type="button" class="zoom-btn" onclick="changeZoom(0.12)" title="ซูมเข้า">➕<span class="z-label"> ซูมเข้า</span></button>
+        <button type="button" class="zoom-btn" onclick="resetView()" title="รีเซ็ตและจัดกลาง">🎯<span class="z-label"> จัดกลาง</span></button>
+        <button type="button" class="zoom-btn" id="btnFullscreen" onclick="toggleMapFullscreen()" title="ขยายกระดานมายแมพเต็มจอ">⛶<span class="z-label"> ขยายจอ</span></button>
       </div>
     </div>
   </section>
@@ -819,8 +1080,8 @@
 
     <!-- PREV / NEXT SEQUENCE BUTTONS -->
     <div class="step-nav-bar">
-      <button class="step-nav-btn" id="btnPrev" onclick="goStep(-1)">⬅️ ก่อนหน้า</button>
-      <button class="step-nav-btn primary" id="btnNext" onclick="goStep(1)">ถัดไป (#02) ➡️</button>
+      <button type="button" class="step-nav-btn" id="btnPrev" onclick="goStep(-1)">⬅️ ก่อนหน้า</button>
+      <button type="button" class="step-nav-btn primary" id="btnNext" onclick="goStep(1)">ถัดไป (#02) ➡️</button>
     </div>
 
     <!-- SUMMARY BOX -->
@@ -845,9 +1106,9 @@
     <div class="audio-card">
       <div class="audio-top">
         <div class="audio-btns">
-          <button class="tts-btn" id="btnSpeakOnce" onclick="toggleSpeakCurrentNode()">▶️ ฟังอธิบายจุดนี้</button>
-          <button class="tts-btn" id="btnAutoSpeak" onclick="toggleAutoSpeak()">🔇 คลิกปุ๊บพูดปั๊บ: ปิด</button>
-          <button class="tts-btn" id="btnToggleScript" onclick="toggleScriptPreview()">📜 ดูบทพูด</button>
+          <button type="button" class="tts-btn" id="btnSpeakOnce" onclick="toggleSpeakCurrentNode()">▶️ ฟังอธิบายจุดนี้</button>
+          <button type="button" class="tts-btn" id="btnAutoSpeak" onclick="toggleAutoSpeak()">🔇 คลิกปุ๊บพูดปั๊บ: ปิด</button>
+          <button type="button" class="tts-btn" id="btnToggleScript" onclick="toggleScriptPreview()">📜 ดูบทพูด</button>
         </div>
         <div class="audio-selectors">
           <select class="tts-select tts-select-voice" id="voiceSelect" onchange="onVoiceSelectChange()" title="เลือกเสียงผู้บรรยาย">
@@ -871,12 +1132,17 @@
 
 </main>
 
+<!-- FOOTER -->
+<footer class="site-footer">
+  🧭 <strong>บทที่ 6 : การเตรียมสนามรบด้านการข่าว (IPB)</strong> • นส. 100-9 Mind Map เจาะลึก 4 ขั้นตอน 27 จุด • จัดทำโดย <span class="footer-credit">DEFF THANAWAT</span>
+</footer>
+
 <!-- QUICK JUMP MODAL (ALL 27 NODES) -->
 <div class="modal-backdrop" id="indexModal" onclick="if(event.target===this) closeIndexModal()">
   <div class="modal-card">
     <div class="modal-head">
       <h3>🗺️ สารบัญลำดับการเรียนรู้ บทที่ 6 : IPB (ครบทั้ง 27 จุด)</h3>
-      <button class="modal-close" onclick="closeIndexModal()">✕</button>
+      <button type="button" class="modal-close" onclick="closeIndexModal()">✕</button>
     </div>
     <div class="modal-body" id="indexGrid"></div>
   </div>
@@ -1508,11 +1774,24 @@ let visitedSet = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || "[1]"))
 let activeNodeId = 1;
 // Track expanded node per depth level so sibling branches auto-collapse cleanly!
 let expandedByLevel = { 0: 1 };
-let currentZoom = 1.0;
+
+const MIN_ZOOM = 0.35;
+const MAX_ZOOM = 1.80;
+
+function getDefaultZoom() {
+  const w = window.innerWidth;
+  if (w < 768) return 0.62;
+  if (w < 1080) return 0.82;
+  return 1.0;
+}
+
+let currentZoom = getDefaultZoom();
+let baseStageW = 920;
+let baseStageH = 620;
+let isMapFullscreen = false;
 
 // ================= TREE EXPANSION LOGIC (AUTO-COLLAPSE SIBLINGS) =================
 function syncExpansionToNode(targetId) {
-  // Build ancestor chain from Root (1) down to targetId
   const chain = [];
   let curr = nodeById[targetId];
   while (curr) {
@@ -1520,7 +1799,6 @@ function syncExpansionToNode(targetId) {
     curr = curr.parent ? nodeById[curr.parent] : null;
   }
 
-  // Reset expansions and expand only ancestors of targetId (plus targetId itself if it has children)
   const nextExpanded = { 0: 1 };
   chain.forEach(node => {
     if (childrenMap[node.id] && childrenMap[node.id].length > 0) {
@@ -1546,10 +1824,10 @@ function selectNode(id, options = { autoCenter: true, speakIfAuto: true }) {
 
 // ================= ULTRA-SMOOTH HORIZONTAL TREE LAYOUT & SVG RENDERER (0.84s) =================
 let prevPositions = {};
+let lastTargetPositions = {};
 let animFrameId = null;
 let scrollAnimId = null;
 
-// Smooth deceleration curve matching cubic-bezier(0.22, 1, 0.36, 1)
 function easeOutExpoSmooth(t) {
   return t >= 1 ? 1 : 1 - Math.pow(1 - t, 4.2);
 }
@@ -1565,8 +1843,20 @@ function getBrightLineColor(hex) {
   return map[hex] || "#6ee7b7";
 }
 
-function smoothScrollViewport(vp, targetLeft, targetTop, duration = 850) {
-  if (scrollAnimId) cancelAnimationFrame(scrollAnimId);
+function cancelSmoothScroll() {
+  if (scrollAnimId) {
+    cancelAnimationFrame(scrollAnimId);
+    scrollAnimId = null;
+  }
+}
+
+function smoothScrollViewport(vp, targetLeft, targetTop, duration = 760) {
+  cancelSmoothScroll();
+  const maxL = Math.max(0, vp.scrollWidth - vp.clientWidth);
+  const maxT = Math.max(0, vp.scrollHeight - vp.clientHeight);
+  const clampedL = Math.max(0, Math.min(maxL, targetLeft));
+  const clampedT = Math.max(0, Math.min(maxT, targetTop));
+
   const startLeft = vp.scrollLeft;
   const startTop = vp.scrollTop;
   const startTime = performance.now();
@@ -1574,13 +1864,40 @@ function smoothScrollViewport(vp, targetLeft, targetTop, duration = 850) {
   function tick(now) {
     const p = Math.min(1, (now - startTime) / duration);
     const e = easeOutExpoSmooth(p);
-    vp.scrollLeft = startLeft + (targetLeft - startLeft) * e;
-    vp.scrollTop = startTop + (targetTop - startTop) * e;
+    vp.scrollLeft = startLeft + (clampedL - startLeft) * e;
+    vp.scrollTop = startTop + (clampedT - startTop) * e;
     if (p < 1) {
       scrollAnimId = requestAnimationFrame(tick);
+    } else {
+      scrollAnimId = null;
     }
   }
   scrollAnimId = requestAnimationFrame(tick);
+}
+
+function syncStageScale(animate = false) {
+  const stage = document.getElementById("mapStage");
+  const sizer = document.getElementById("mapSizer");
+  const zoomTag = document.getElementById("zoomTag");
+
+  stage.classList.toggle("zoom-animate", !!animate);
+  stage.style.transform = `scale(${currentZoom})`;
+  sizer.style.width = Math.ceil(baseStageW * currentZoom) + "px";
+  sizer.style.height = Math.ceil(baseStageH * currentZoom) + "px";
+  if (zoomTag) {
+    zoomTag.textContent = Math.round(currentZoom * 100) + "%";
+  }
+}
+
+function centerOnNode(nodeId, duration = 760) {
+  const vp = document.getElementById("mapViewport");
+  const pos = lastTargetPositions[nodeId];
+  if (!vp || !pos) return;
+  const nodeCenterX = (pos.x + pos.w / 2) * currentZoom;
+  const nodeCenterY = (pos.y + pos.h / 2) * currentZoom;
+  const targetLeft = nodeCenterX - vp.clientWidth * 0.45;
+  const targetTop = nodeCenterY - vp.clientHeight * 0.48;
+  smoothScrollViewport(vp, targetLeft, targetTop, duration);
 }
 
 function renderMindMap(autoCenter = false) {
@@ -1588,7 +1905,6 @@ function renderMindMap(autoCenter = false) {
   const svg = document.getElementById("mapSvg");
   const stage = document.getElementById("mapStage");
 
-  // Determine which nodes are visible based on expandedByLevel
   const visibleNodes = [];
   function collectVisible(nodeId) {
     const node = nodeById[nodeId];
@@ -1600,13 +1916,11 @@ function renderMindMap(autoCenter = false) {
   }
   collectVisible(1);
 
-  // Layout parameters
   const colWidth = 285;
   const startX = 28;
   const nodeW = 236;
   const vGap = 18;
 
-  // Compute subtree vertical height for clean balanced tree spacing
   const memoHeight = {};
   function getNodeBoxHeight(n) {
     if (n.level === 0) return 118;
@@ -1630,7 +1944,7 @@ function renderMindMap(autoCenter = false) {
     return memoHeight[nodeId];
   }
 
-  const totalTreeH = Math.max(620, calcSubtreeHeight(1) + 80);
+  const totalTreeH = Math.max(580, calcSubtreeHeight(1) + 84);
   const targetPositions = {};
 
   function assignPos(nodeId, topY) {
@@ -1652,17 +1966,18 @@ function renderMindMap(autoCenter = false) {
     }
   }
   assignPos(1, 36);
+  lastTargetPositions = targetPositions;
 
   const maxLevel = Math.max(...visibleNodes.map(n => n.level));
-  const stageW = Math.max(920, startX + (maxLevel + 1) * colWidth + 60);
-  const stageH = totalTreeH;
+  baseStageW = Math.max(760, startX + (maxLevel + 1) * colWidth + 60);
+  baseStageH = totalTreeH;
 
-  stage.style.width = stageW + "px";
-  stage.style.height = stageH + "px";
-  svg.setAttribute("width", stageW);
-  svg.setAttribute("height", stageH);
+  stage.style.width = baseStageW + "px";
+  stage.style.height = baseStageH + "px";
+  svg.setAttribute("width", baseStageW);
+  svg.setAttribute("height", baseStageH);
+  syncStageScale(false);
 
-  // Prepare start states for ultra-smooth 0.84s glide + staggered child peel-out
   const isFirstRender = Object.keys(prevPositions).length === 0;
   let newSiblingIndex = 0;
   const startStates = {};
@@ -1717,10 +2032,8 @@ function renderMindMap(autoCenter = false) {
     `;
   }).join("");
 
-  // Update progress chip
   document.getElementById("progressChip").textContent = `✅ ศึกษาแล้ว ${visitedSet.size} / ${IPB_NODES.length} จุด`;
 
-  // Synchronized 60fps 840ms Glide + Live SVG Bezier Connectors
   if (animFrameId) cancelAnimationFrame(animFrameId);
   const DURATION = 840;
   const t0 = performance.now();
@@ -1751,7 +2064,6 @@ function renderMindMap(autoCenter = false) {
       }
     });
 
-    // Redraw SVG Bezier Connectors locked to live card edges
     let pathsHtml = "";
     visibleNodes.forEach(node => {
       if (node.parent && currentPos[node.parent] && currentPos[node.id]) {
@@ -1781,11 +2093,7 @@ function renderMindMap(autoCenter = false) {
   animFrameId = requestAnimationFrame(renderFrame);
 
   if (autoCenter && targetPositions[activeNodeId]) {
-    const vp = document.getElementById("mapViewport");
-    const pos = targetPositions[activeNodeId];
-    const targetScrollLeft = Math.max(0, (pos.x * currentZoom) - vp.clientWidth * 0.42);
-    const targetScrollTop = Math.max(0, (pos.y * currentZoom) - vp.clientHeight * 0.42);
-    smoothScrollViewport(vp, targetScrollLeft, targetScrollTop, 850);
+    centerOnNode(activeNodeId, 760);
   }
 }
 
@@ -1801,7 +2109,6 @@ function renderDetailPanel() {
   document.getElementById("detailExam").innerHTML = node.examTip;
   document.getElementById("scriptPreview").textContent = "🎙️ บทพูดอาจารย์ติว: " + node.speech;
 
-  // Prev / Next buttons
   const btnPrev = document.getElementById("btnPrev");
   const btnNext = document.getElementById("btnNext");
 
@@ -1831,8 +2138,18 @@ function goStep(delta) {
   }
 }
 
-// Keyboard navigation (Left / Right arrows)
+// Keyboard navigation (Left / Right arrows + ESC exits fullscreen/modal)
 document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") {
+    if (document.getElementById("indexModal").classList.contains("open")) {
+      closeIndexModal();
+      return;
+    }
+    if (isMapFullscreen) {
+      toggleMapFullscreen();
+      return;
+    }
+  }
   if (document.getElementById("indexModal").classList.contains("open")) return;
   if (e.key === "ArrowRight") {
     e.preventDefault();
@@ -1843,26 +2160,60 @@ document.addEventListener("keydown", (e) => {
   }
 });
 
-// ================= PAN & ZOOM =================
+// ================= PRO PAN & ZOOM (BUTTONS + TRACKPAD PINCH + 2-FINGER TOUCH PINCH) =================
+function setZoomAtPoint(targetZoom, focalX, focalY, animate = false) {
+  const vp = document.getElementById("mapViewport");
+  const clamped = Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, targetZoom));
+  const oldZoom = currentZoom;
+  if (Math.abs(clamped - oldZoom) < 0.0005) return;
+
+  cancelSmoothScroll();
+  const fx = (typeof focalX === "number") ? focalX : vp.clientWidth / 2;
+  const fy = (typeof focalY === "number") ? focalY : vp.clientHeight / 2;
+
+  const contentX = (vp.scrollLeft + fx) / oldZoom;
+  const contentY = (vp.scrollTop + fy) / oldZoom;
+
+  currentZoom = clamped;
+  syncStageScale(animate);
+
+  vp.scrollLeft = Math.max(0, contentX * currentZoom - fx);
+  vp.scrollTop = Math.max(0, contentY * currentZoom - fy);
+}
+
 function changeZoom(delta) {
-  currentZoom = Math.min(1.45, Math.max(0.65, +(currentZoom + delta).toFixed(2)));
-  document.getElementById("mapStage").style.transform = `scale(${currentZoom})`;
-  document.getElementById("zoomTag").textContent = Math.round(currentZoom * 100) + "%";
+  const vp = document.getElementById("mapViewport");
+  setZoomAtPoint(+(currentZoom + delta).toFixed(2), vp.clientWidth / 2, vp.clientHeight / 2, false);
 }
 
 function resetView() {
-  currentZoom = 1.0;
-  document.getElementById("mapStage").style.transform = "scale(1)";
-  document.getElementById("zoomTag").textContent = "100%";
-  renderMindMap(true);
+  currentZoom = getDefaultZoom();
+  syncStageScale(true);
+  centerOnNode(activeNodeId, 600);
 }
 
-// Drag-to-pan on map viewport
-(function enableDragPan() {
+function toggleMapFullscreen() {
+  const panel = document.getElementById("mapPanel");
+  const btn = document.getElementById("btnFullscreen");
+  isMapFullscreen = !isMapFullscreen;
+  panel.classList.toggle("is-fullscreen", isMapFullscreen);
+  document.body.classList.toggle("map-fs-lock", isMapFullscreen);
+  btn.classList.toggle("fs-active", isMapFullscreen);
+  btn.innerHTML = isMapFullscreen
+    ? '✕<span class="z-label"> ย่อกลับ</span>'
+    : '⛶<span class="z-label"> ขยายจอ</span>';
+  setTimeout(() => centerOnNode(activeNodeId, 450), 60);
+}
+
+// 1) Mouse Drag-to-Pan + Laptop Trackpad Pinch (Ctrl/Meta + Wheel) + Mobile/iPad 2-Finger Pinch-to-Zoom
+(function enableProPanAndZoom() {
   const vp = document.getElementById("mapViewport");
+
+  // --- Mouse Drag-to-Pan (Desktop) ---
   let isDown = false, startX = 0, startY = 0, scrollL = 0, scrollT = 0;
   vp.addEventListener("mousedown", (e) => {
     if (e.target.closest(".mm-node") || e.target.closest(".zoom-controls")) return;
+    cancelSmoothScroll();
     isDown = true;
     startX = e.pageX - vp.offsetLeft;
     startY = e.pageY - vp.offsetTop;
@@ -1878,6 +2229,97 @@ function resetView() {
     vp.scrollLeft = scrollL - (x - startX);
     vp.scrollTop = scrollT - (y - startY);
   });
+
+  // --- Laptop Trackpad Pinch-to-Zoom & Ctrl/Cmd + Mouse Wheel ---
+  // Note: macOS/Windows precision trackpads emit wheel events with ctrlKey = true on 2-finger pinch!
+  vp.addEventListener("wheel", (e) => {
+    if (e.ctrlKey || e.metaKey) {
+      e.preventDefault();
+      const rect = vp.getBoundingClientRect();
+      const fx = e.clientX - rect.left;
+      const fy = e.clientY - rect.top;
+      // Smooth sensitivity: finer for trackpad deltas, comfortable for stepped mouse wheels
+      const sens = Math.abs(e.deltaY) >= 40 ? 0.0028 : 0.0095;
+      const factor = Math.exp(-e.deltaY * sens);
+      setZoomAtPoint(currentZoom * factor, fx, fy, false);
+    }
+  }, { passive: false });
+
+  // --- Mobile / iPad 2-Finger Pinch-to-Zoom (+ Simultaneous Pan) ---
+  let isPinching = false;
+  let pinchStartDist = 0;
+  let pinchStartZoom = 1;
+  let pinchContentX = 0;
+  let pinchContentY = 0;
+
+  function getTouchDistance(t1, t2) {
+    const dx = t1.clientX - t2.clientX;
+    const dy = t1.clientY - t2.clientY;
+    return Math.hypot(dx, dy);
+  }
+  function getTouchMidpoint(t1, t2, rect) {
+    return {
+      x: ((t1.clientX + t2.clientX) / 2) - rect.left,
+      y: ((t1.clientY + t2.clientY) / 2) - rect.top
+    };
+  }
+
+  vp.addEventListener("touchstart", (e) => {
+    if (e.touches.length === 2) {
+      cancelSmoothScroll();
+      isPinching = true;
+      const rect = vp.getBoundingClientRect();
+      pinchStartDist = Math.max(1, getTouchDistance(e.touches[0], e.touches[1]));
+      pinchStartZoom = currentZoom;
+      const mid = getTouchMidpoint(e.touches[0], e.touches[1], rect);
+      pinchContentX = (vp.scrollLeft + mid.x) / currentZoom;
+      pinchContentY = (vp.scrollTop + mid.y) / currentZoom;
+    } else {
+      isPinching = false;
+    }
+  }, { passive: true });
+
+  vp.addEventListener("touchmove", (e) => {
+    if (isPinching && e.touches.length === 2) {
+      e.preventDefault();
+      const rect = vp.getBoundingClientRect();
+      const currDist = getTouchDistance(e.touches[0], e.touches[1]);
+      const mid = getTouchMidpoint(e.touches[0], e.touches[1], rect);
+      const nextZoom = Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, pinchStartZoom * (currDist / pinchStartDist)));
+
+      currentZoom = nextZoom;
+      syncStageScale(false);
+
+      vp.scrollLeft = Math.max(0, pinchContentX * currentZoom - mid.x);
+      vp.scrollTop = Math.max(0, pinchContentY * currentZoom - mid.y);
+    }
+  }, { passive: false });
+
+  vp.addEventListener("touchend", (e) => {
+    if (e.touches.length < 2) {
+      isPinching = false;
+    }
+  }, { passive: true });
+  vp.addEventListener("touchcancel", () => { isPinching = false; }, { passive: true });
+
+  // Prevent iOS Safari / macOS Safari native page-pinch when pinching inside the Mind Map board
+  let safariGestureStartZoom = 1;
+  vp.addEventListener("gesturestart", (e) => {
+    e.preventDefault();
+    safariGestureStartZoom = currentZoom;
+  }, { passive: false });
+  vp.addEventListener("gesturechange", (e) => {
+    e.preventDefault();
+    if (!isPinching && typeof e.scale === "number") {
+      const rect = vp.getBoundingClientRect();
+      const fx = (typeof e.clientX === "number" && e.clientX > 0) ? (e.clientX - rect.left) : vp.clientWidth / 2;
+      const fy = (typeof e.clientY === "number" && e.clientY > 0) ? (e.clientY - rect.top) : vp.clientHeight / 2;
+      setZoomAtPoint(safariGestureStartZoom * e.scale, fx, fy, false);
+    }
+  }, { passive: false });
+  vp.addEventListener("gestureend", (e) => {
+    e.preventDefault();
+  }, { passive: false });
 })();
 
 // ================= COMPACT HOW-TO & INDEX MODAL =================
@@ -1887,6 +2329,18 @@ function toggleHowto() {
   const hidden = steps.style.display === "none";
   steps.style.display = hidden ? "flex" : "none";
   btn.textContent = hidden ? "ซ่อน" : "แสดง";
+}
+
+function initResponsiveChrome() {
+  // On mobile portrait, collapse the how-to pill steps by default so the green board sits cleanly at the top like desktop
+  if (window.innerWidth < 768) {
+    const steps = document.getElementById("howtoSteps");
+    const btn = document.getElementById("howtoToggleBtn");
+    if (steps && btn) {
+      steps.style.display = "none";
+      btn.textContent = "แสดง";
+    }
+  }
 }
 
 function openIndexModal() {
@@ -2446,8 +2900,18 @@ function toggleScriptPreview() {
 }
 
 // ================= INITIALIZE =================
+initResponsiveChrome();
 renderMindMap(false);
 renderDetailPanel();
+// Ensure the Root + 4 Main Steps frame cleanly on initial load across Mobile/iPad/PC
+setTimeout(() => {
+  syncStageScale(false);
+  const vp = document.getElementById("mapViewport");
+  if (vp) {
+    vp.scrollLeft = 0;
+    vp.scrollTop = Math.max(0, (baseStageH * currentZoom - vp.clientHeight) / 2);
+  }
+}, 40);
 </script>
 </body>
 </html>
